@@ -14,4 +14,7 @@ This project use [git-flow](http://nvie.com/posts/a-successful-git-branching-mod
  6. When developping a new feature, write tests for it.
  7. All PRs should be reviewed by one person before merging.
 
+### Coding guidelines
+
+See [[Coding-Guidelines]].
 
