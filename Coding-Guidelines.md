@@ -10,20 +10,6 @@ One can break those rules if the situation requires it. Keep it contained.
 
 Some specific rules for this package :
 
-Git
----
-
-This project use git-flow {nvie.com/posts/a-successful-git-branching-model}
-as a model for branches management. In particular :
-
- 1. master is for release only
- 2. when you commit to develop, run nosetests before. All tests should pass.
- 3. when you commit to develop, run nosetests before. All tests should pass.
- 4. when you commit to develop, run nosetests before. All tests should pass.
- 5. in 'feat/' branches, you do whatever you want.
- 6. when developping a new feature, write tests for it.
-
-
 Alignement
 ----------
 
