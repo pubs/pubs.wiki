@@ -4,7 +4,7 @@ Welcome to the pubs wiki!
 
 ### Git
 
-This project use git-flow [nvie.com/posts/a-successful-git-branching-model](http://nvie.com/posts/a-successful-git-branching-model) as a model for branches management. In particular :
+This project use [git-flow](http://nvie.com/posts/a-successful-git-branching-model) as a model for branches management. In particular :
 
  1. Master is for release only
  2. When you commit to develop, run unit tests before. All tests should pass.
