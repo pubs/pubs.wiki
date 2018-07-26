@@ -12,6 +12,8 @@ This project use [git-flow](http://nvie.com/posts/a-successful-git-branching-mod
  4. When developing a new feature, write tests for it.
  5. All pull requests should be reviewed by one person before merging.
 
+For releasing, please see instructions at [[Releases]].
+
 ### Coding guidelines
 
 See [[Coding-Guidelines]].
