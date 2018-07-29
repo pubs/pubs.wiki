@@ -10,7 +10,7 @@ One can break those rules if the situation requires it. Keep it contained.
 
 Some specific rules for this package :
 
-Alignement
+Alignment
 ----------
 
 We strive for code clarity first, and then conformance to pep-8.
