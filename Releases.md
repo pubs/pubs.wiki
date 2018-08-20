@@ -8,4 +8,4 @@ _This is a draft._
 - merge
 - tag the release
 - `python setup.py sdist`
-- `twine upload dist/pubs-<new versions>.py`
+- `twine upload dist/pubs-<new versions>.tar.gz`
