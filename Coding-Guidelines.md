@@ -70,10 +70,10 @@ Unless you have a good reason, use 'open' as such :
 - yes:
 
         with open(path, 'w') as f:
-             f.read()
+            f.read()
 
 - no:
 
         f = open(path, 'r')
-                f.read()
+        f.read()
         f.close()
