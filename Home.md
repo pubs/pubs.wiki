@@ -1,20 +1,4 @@
 Welcome to the pubs wiki!
 
-## Contributing
-
-### Git
-
-This project use [git-flow](http://nvie.com/posts/a-successful-git-branching-model) as a model for branches management. In particular :
-
- 1. When you commit, run unit tests before. All tests should pass.
- 2. All test should always pass on master.
- 3. In 'feat/' branches, you do whatever you want.
- 4. When developing a new feature, write tests for it.
- 5. All pull requests should be reviewed by one person before merging.
-
-For releasing, please see instructions at [[Releases]].
-
-### Coding guidelines
-
-See [[Coding-Guidelines]].
+This wiki is free for any user of pubs to edit. It is meant as a place to share settings, tips and tricks, discuss how pubs integrate in your workflow. If you are thinking about contributing to the code, see [[Contributing]].
 
